@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="56" viewBox="0 0 900 56" role="img" aria-labelledby="title">
+  <title id="title">03 / Engineering stack</title>
+  <path d="M0 48H900" stroke="#25334A"/>
+  <text x="8" y="34" fill="#67E8F9" font-family="'Comic Sans MS',cursive" font-size="23" font-weight="700">04 / ENGINEERING STACK</text>
+  <circle cx="884" cy="27" r="4" fill="#34D399"><animate attributeName="opacity" values=".4;1;.4" dur="3.4s" repeatCount="indefinite"/></circle>
+</svg>

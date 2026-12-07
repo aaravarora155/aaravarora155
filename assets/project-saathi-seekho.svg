@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title description">
+  <title id="title">Saathi Seekho</title>
+  <desc id="description">An AI-assisted learning companion focused on understanding concepts.</desc>
+  <rect x="1" y="1" width="638" height="218" rx="16" fill="#0B1220" stroke="#25334A" stroke-width="2"/>
+  <path d="M17 2h606" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="52" r="21" fill="#29234A"/>
+  <path d="M42 45h20v14H51l-6 5v-5h-3z" fill="none" stroke="#A78BFA" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="48" cy="52" r="1.5" fill="#A78BFA"/><circle cx="52" cy="52" r="1.5" fill="#A78BFA"/><circle cx="56" cy="52" r="1.5" fill="#A78BFA"/>
+  <text x="88" y="50" fill="#F8FAFC" font-family="'Comic Sans MS', cursive" font-size="24" font-weight="700">Saathi Seekho</text>
+  <text x="88" y="75" fill="#A78BFA" font-family="'Comic Sans MS', cursive" font-size="12" letter-spacing="2">AI LEARNING COMPANION</text>
+  <path d="M34 107h572" stroke="#1E293B"/>
+  <text x="36" y="137" fill="#CBD5E1" font-family="'Comic Sans MS', cursive" font-size="15">An AI-assisted learning platform that helps</text>
+  <text x="36" y="160" fill="#CBD5E1" font-family="'Comic Sans MS', cursive" font-size="15">students grow by teaching concepts clearly.</text>
+  <text x="36" y="194" fill="#A78BFA" font-family="'Comic Sans MS', cursive" font-size="10" letter-spacing="2">AI · EDUCATION · PRODUCT</text>
+  <circle cx="590" cy="190" r="4" fill="#A78BFA">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="3.4s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="194" viewBox="0 0 1000 194" role="img" aria-labelledby="title description">
+  <title id="title">Profile details</title>
+  <desc id="description">Student developer in London focused on robotics, AI, and full-stack software. Computer Science student, Computer Science Club President, National Computer Science Honor Society Outreach Lead, and FRC 1884 Lead Developer.</desc>
+  <rect x="2" y="2" width="996" height="190" rx="16" fill="#0B1220" stroke="#25334A" stroke-width="2"/>
+<!--  <path d="M3 3h994" stroke="#22D3EE" stroke-width="3" stroke-linecap="round"/>-->
+  <g font-family="'Comic Sans MS','Comic Sans',cursive">
+    <text x="30" y="45" fill="#F8FAFC" font-size="19" font-weight="700">Student developer at the American School in London</text>
+    <text x="30" y="73" fill="#CBD5E1" font-size="16">Working across robotics, AI, and full-stack software—turning ideas into useful systems.</text>
+    <text x="30" y="100" fill="#67E8F9" font-size="13" font-weight="700" letter-spacing="1">BASED IN</text>
+    <text x="118" y="100" fill="#E2E8F0" font-size="15">London, UK</text>
+    <text x="30" y="130" fill="#67E8F9" font-size="13" font-weight="700" letter-spacing="1">STUDYING</text>
+    <text x="118" y="130" fill="#E2E8F0" font-size="15">Computer Science &amp; Engineering</text>
+    <text x="30" y="165" fill="#A78BFA" font-size="13" font-weight="700" letter-spacing="1">LEADERSHIP</text>
+    <text x="144" y="165" fill="#E2E8F0" font-size="15">CS Club President · NCSHS Outreach Lead · Lead Developer for FRC Griffins 1884</text>
+  </g>
+</svg>

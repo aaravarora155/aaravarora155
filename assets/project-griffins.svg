@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title description">
+  <title id="title">Griffins 1884</title>
+  <desc id="description">Robot software, infrastructure, mechanisms, and diagnostics for FRC 1884.</desc>
+  <rect x="1" y="1" width="638" height="218" rx="16" fill="#0B1220" stroke="#25334A" stroke-width="2"/>
+  <path d="M17 2h606" stroke="#FBBF24" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="52" r="21" fill="#403317"/>
+  <path d="M44 43h16v7h-5v12h-6V50h-5z" fill="none" stroke="#FBBF24" stroke-width="2" stroke-linejoin="round"/>
+  <circle cx="52" cy="39" r="2" fill="#FBBF24"/><circle cx="39" cy="52" r="2" fill="#FBBF24"/><circle cx="65" cy="52" r="2" fill="#FBBF24"/>
+  <text x="88" y="50" fill="#F8FAFC" font-family="'Comic Sans MS', cursive" font-size="24" font-weight="700">Griffins 1884</text>
+  <text x="88" y="75" fill="#FBBF24" font-family="'Comic Sans MS', cursive" font-size="12" letter-spacing="2">FIRST ROBOTICS · FRC</text>
+  <path d="M34 107h572" stroke="#1E293B"/>
+  <text x="36" y="137" fill="#CBD5E1" font-family="'Comic Sans MS', cursive" font-size="15">Building robot infrastructure, subsystems, and</text>
+  <text x="36" y="160" fill="#CBD5E1" font-family="'Comic Sans MS', cursive" font-size="15">diagnostic tools for the ASL FIRST Robotics team.</text>
+  <text x="36" y="194" fill="#FBBF24" font-family="'Comic Sans MS', cursive" font-size="10" letter-spacing="2">ROBOTICS · CONTROLS · FRC 1884</text>
+  <circle cx="590" cy="190" r="4" fill="#FBBF24">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="3.2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
