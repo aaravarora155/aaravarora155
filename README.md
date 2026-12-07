@@ -16,7 +16,7 @@
   <img width="44%" src="./assets/project-griffins.svg" alt="Griffins 1884 — robot software, subsystems, mechanisms, and diagnostic tools for the FIRST Robotics team." />
 </div>
 
-<div align="center"><img width="100%" src="./assets/section-stack.svg" alt="04 — Engineering stack" /></div>
+<div align="center"><img width="100%" src="./assets/section-stack.svg" alt="03 — Engineering stack" /></div>
 <div align="center">
   <img width="40%" src="./assets/stack-robotics.svg" alt="Robotics stack: FIRST Robotics, FRC control systems, robot diagnostics, and Fusion 360." />
   <img width="40%" src="./assets/stack-ai-learning.svg" alt="AI and learning stack: regression, RAG, neural networks, and learning platforms." />
@@ -30,10 +30,5 @@
   <img width="40%" src="./assets/stack-design.svg" alt="Engineering design using Fusion 360, CAD, and mechanism design." />
 </div>
 
-<div align="center"><img width="100%" src="./assets/section-focus.svg" alt="05 — Current focus" /></div>
+<div align="center"><img width="100%" src="./assets/section-focus.svg" alt="04 — Current focus" /></div>
 <div align="center"><img width="90%" src="./assets/current-focus.svg" alt="Current focus: FRC robot systems, student learning tools, applied AI research, and robotics outreach." /></div>
-
-<div align="center"><img width="100%" src="./assets/section-contributions.svg" alt="06 — Contributions" /></div>
-<div align="center">
-  <img width="85%" src="https://ghchart.rshah.org/22C55E/aaravarora155" alt="Aarav's green GitHub contribution graph" />
-</div>
