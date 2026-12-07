@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-labelledby="title description">
+  <title id="title">True Sight</title>
+  <desc id="description">Learning analytics that turn content gaps into a clearer path forward.</desc>
+  <rect x="1" y="1" width="638" height="218" rx="16" fill="#0B1220" stroke="#25334A" stroke-width="2"/>
+  <path d="M17 2h606" stroke="#67E8F9" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="52" cy="52" r="21" fill="#103344"/>
+  <path d="M41 52s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8Z" fill="none" stroke="#67E8F9" stroke-width="2"/>
+  <circle cx="52" cy="52" r="3" fill="#67E8F9"/>
+  <text x="88" y="50" fill="#F8FAFC" font-family="'Comic Sans MS', cursive" font-size="24" font-weight="700">True Sight</text>
+  <text x="88" y="75" fill="#67E8F9" font-family="'Comic Sans MS', cursive" font-size="12" letter-spacing="2">LEARNING ANALYTICS</text>
+  <path d="M34 107h572" stroke="#1E293B"/>
+  <text x="36" y="137" fill="#CBD5E1" font-family="'Comic Sans MS', cursive" font-size="15">Uses statistical regression to spot content gaps,</text>
+  <text x="36" y="160" fill="#CBD5E1" font-family="'Comic Sans MS', cursive" font-size="15">then connects students to support through Flint K-12.</text>
+  <text x="36" y="194" fill="#67E8F9" font-family="'Comic Sans MS', cursive" font-size="10" letter-spacing="2">EDTECH · DATA · LEARNING SYSTEMS</text>
+  <circle cx="590" cy="190" r="4" fill="#67E8F9">
+    <animate attributeName="opacity" values="0.35;1;0.35" dur="3s" repeatCount="indefinite"/>
+  </circle>
+</svg>

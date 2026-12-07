@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title description">
+  <title id="title">Current focus</title>
+  <desc id="description">Building FRC robot systems, developing learning tools, exploring applied AI, and mentoring students through robotics outreach.</desc>
+  <rect x="2" y="2" width="996" height="216" rx="16" fill="#0B1220" stroke="#25334A" stroke-width="2"/>
+<!--  <path d="M3 3h994" stroke="#A78BFA" stroke-width="3" stroke-linecap="round"/>-->
+  <g font-family="'Comic Sans MS','Comic Sans',cursive">
+    <text x="30" y="48" fill="#FBBF24" font-size="15" font-weight="700">01 / ROBOT SYSTEMS</text>
+    <text x="30" y="75" fill="#CBD5E1" font-size="15">Infrastructure, mechanisms, and control systems for FRC.</text>
+    <text x="515" y="48" fill="#67E8F9" font-size="15" font-weight="700">02 / LEARNING TOOLS</text>
+    <text x="515" y="75" fill="#CBD5E1" font-size="15">Helping students find and close knowledge gaps.</text>
+    <text x="30" y="130" fill="#F472B6" font-size="15" font-weight="700">03 / APPLIED AI</text>
+    <text x="30" y="157" fill="#CBD5E1" font-size="15">Neural-network optimization for handwriting recognition.</text>
+    <text x="515" y="130" fill="#34D399" font-size="15" font-weight="700">04 / OUTREACH</text>
+    <text x="515" y="157" fill="#CBD5E1" font-size="15">Mentoring students through robotics programs.</text>
+  </g>
+  <circle cx="965" cy="190" r="4" fill="#A78BFA"><animate attributeName="opacity" values=".3;1;.3" dur="3s" repeatCount="indefinite"/></circle>
+</svg>
